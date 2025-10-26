@@ -19,3 +19,4 @@ D:\Projects\Game Port-all\obj\Debug\net8.0-windows\refint\GamePortAll.dll
 D:\Projects\Game Port-all\obj\Debug\net8.0-windows\GamePortAll.pdb
 D:\Projects\Game Port-all\obj\Debug\net8.0-windows\GamePortAll.genruntimeconfig.cache
 D:\Projects\Game Port-all\obj\Debug\net8.0-windows\ref\GamePortAll.dll
+D:\Projects\Game Port-all\obj\Debug\net8.0-windows\GamePortAll.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GamePortAll")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+172e0b85607d909c07276a44f17ae5f8c54ee39d")]
 [assembly: System.Reflection.AssemblyProductAttribute("GamePortAll")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GamePortAll")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
