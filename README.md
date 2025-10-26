@@ -8,7 +8,7 @@ A beautiful, modern game launcher application for Windows that lets you organize
 🚀 **Quick Launch** - Launch games with a single click  
 💾 **Persistent Storage** - Your game library is automatically saved  
 🗑️ **Easy Management** - Remove games from your library anytime  
-🎨 **Modern UI** - Beautiful dark theme with smooth interactions  
+🎨 **Modern UI** - Beautiful dark theme with smooth interactions
 
 ## Requirements
 
@@ -47,6 +47,7 @@ The executable will be in: `bin\Release\net8.0-windows\win-x64\publish\`
 ## Data Storage
 
 Your game library is saved at:
+
 ```
 %APPDATA%\GamePortAll\games.txt
 ```
